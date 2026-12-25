@@ -6,15 +6,12 @@
     "runtimeVersion": {
       "policy": "appVersion"
     },
-
     "web": {
       "favicon": "./assets/favicon.png"
     },
-
     "experiments": {
       "tsconfigPaths": true
     },
-
     "plugins": [
       [
         "expo-splash-screen",
@@ -24,13 +21,12 @@
         }
       ]
     ],
-
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-
     "userInterfaceStyle": "light",
-
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true
     },
@@ -40,6 +36,15 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ea6dbcd1-1488-4323-a58c-f804e3057023"
+      }
+    },
+    "owner": "mena4455",
+    "updates": {
+      "url": "https://u.expo.dev/ea6dbcd1-1488-4323-a58c-f804e3057023"
     }
   }
 }
